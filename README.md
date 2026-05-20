@@ -1,6 +1,6 @@
 # CineGraph - Movie GraphRAG Application
 
-CineGraph is an AI-powered movie query application that uses Neo4j GraphRAG to index and query movie entities and relationships. Users can ask questions about movies, actors, directors, writers, and genres through a Next.js web interface, receiving natural language responses.
+CineGraph is an AI-powered movie query application that uses Neo4j GraphRAG to index and query movie entities and relationships. Users can ask questions about movies, actors, directors, writers, and genres through a Next.js web interface, receiving natural language responses. 
 
 
 ## Features
